@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#e56db8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.contenedor{
+
+    width:70%;
+    max-width:900px;
+    background:#efefef;
+    text-align:center;
+    padding:50px;
+
+}
+
+.foto img{
+
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+
+}
+
+h1{
+
+    margin-top:20px;
+    font-size:60px;
+    font-weight:normal;
+
+}
+
+h2{
+
+    color:gray;
+    margin-top:10px;
+    font-size:30px;
+
+}
+
+.redes{
+
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:35px;
+
+}
+
+.icono{
+
+    width:75px;
+    height:75px;
+    background:black;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:35px;
+    text-decoration:none;
+
+}
+
+h3{
+
+    margin-top:60px;
+    font-size:40px;
+
+}
+
+.practicas{
+
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+
+}
+
+.boton{
+
+    background:black;
+    color:#00bfff;
+    text-decoration:none;
+    padding:18px 55px;
+    font-size:28px;
+    border-radius:10px;
+
+}
+
+.boton:hover{
+    transform:scale(1.05);
+
+}
